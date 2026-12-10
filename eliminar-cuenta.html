@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eliminar cuenta — DETALLARG</title>
+<meta name="description" content="Cómo pedir la eliminación de tu cuenta de DetallARG y de todos los datos del taller.">
+<link rel="canonical" href="https://detallarg.com/eliminar-cuenta">
+<meta name="theme-color" content="#F3F1EC">
+
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+
+<!-- Página legal: sin Google Analytics ni ningún otro script de seguimiento, y el texto no depende de JavaScript. -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230A0A0B%22/><text x=%2250%22 y=%2258%22 font-family=%22Archivo%22 font-weight=%22800%22 font-size=%2242%22 fill=%22%23C77B3E%22 text-anchor=%22middle%22>DA</text></svg>">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="theme-light">
+
+<header>
+  <div class="container" style="display:flex;justify-content:space-between;align-items:center;">
+    <a href="/" class="logo" style="text-decoration:none;">DETALL<span class="arg chrome">ARG</span></a>
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="/#funciones">Funcionalidades</a>
+      <a href="/#precios">Planes</a>
+      <a href="/#equipo">Quiénes somos</a>
+      <a href="/#contacto">Contacto</a>
+    </nav>
+    <a href="/#precios" class="btn-primary header-cta-desktop">Probar 14 días gratis</a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars" id="menuIcon" aria-hidden="true"></i>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/#funciones" onclick="closeMenu()">Funcionalidades</a>
+  <a href="/#precios" onclick="closeMenu()">Planes</a>
+  <a href="/#equipo" onclick="closeMenu()">Quiénes somos</a>
+  <a href="/#contacto" onclick="closeMenu()">Contacto</a>
+  <a href="/#precios" class="btn-primary" onclick="closeMenu()">Probar 14 días gratis</a>
+</div>
+
+<main>
+<section class="band tight legal-hero" data-theme="light">
+  <div class="container">
+    <span class="eyebrow">Legal</span>
+    <h1>Eliminar tu cuenta de DetallARG</h1>
+    <p class="legal-updated">Última actualización: 10 de diciembre de 2026</p>
+  </div>
+</section>
+
+<section class="band tight" data-theme="light" style="padding-top:0;">
+  <div class="container legal-body">
+
+    <h2 id="como">Cómo pedirlo</h2>
+    <p>Para eliminar tu cuenta de DetallARG y todos sus datos, mandá un mail a <a href="mailto:soporte@detallarg.com?subject=Eliminar%20mi%20cuenta">soporte@detallarg.com</a> <strong>desde el correo con el que registraste el taller</strong>, con el asunto <strong>“Eliminar mi cuenta”</strong>.</p>
+
+    <h2 id="que-se-borra">Qué se borra</h2>
+    <p>Se borran la cuenta y todos los datos del taller: clientes, vehículos, trabajos, insumos, finanzas, fotos y firmas.</p>
+
+    <h2 id="plazos">En cuánto tiempo</h2>
+    <p>Eliminamos la cuenta y todos los datos del taller dentro de los 30 días corridos de recibido el pedido. Las copias de seguridad de la infraestructura pueden conservar esos datos por un período adicional de hasta 30 días, vencido el cual se eliminan definitivamente.</p>
+
+    <h2 id="antes">Antes de pedirlo</h2>
+    <p>Te conviene exportar tus datos con la opción <strong>“Exportar mis datos”</strong> de la app.</p>
+
+    <h2 id="mas">Más información</h2>
+    <p>Para saber qué datos tratamos y cuáles son tus derechos, leé la <a href="/privacidad">Política de Privacidad</a>.</p>
+
+  </div>
+</section>
+</main>
+
+<footer data-theme="dark">
+  <div class="container">
+    <div class="footer-top">
+      <a href="/" class="logo" style="text-decoration:none;">DETALL<span class="arg chrome">ARG</span></a>
+      <div class="footer-links">
+        <a href="/#funciones">Funcionalidades</a>
+        <a href="/#precios">Planes</a>
+        <a href="/terminos.html">Términos y condiciones</a>
+        <a href="/privacidad">Política de Privacidad</a>
+        <a href="/eliminar-cuenta">Eliminar cuenta</a>
+      </div>
+    </div>
+    <div class="footer-legal">© 2026 DETALLARG.COM — Hecho en Argentina para la industria del detailing.</div>
+  </div>
+</footer>
+
+<script>
+// Solo abre y cierra el menú del celular. El texto de la página no depende de esto.
+function toggleMenu(){
+  const menu = document.getElementById('mobileMenu');
+  const btn = document.querySelector('.menu-toggle');
+  const icon = document.getElementById('menuIcon');
+  const isOpen = menu.classList.toggle('open');
+  btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  icon.className = isOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+}
+function closeMenu(){
+  document.getElementById('mobileMenu').classList.remove('open');
+  document.querySelector('.menu-toggle').setAttribute('aria-expanded','false');
+  document.getElementById('menuIcon').className = 'fa-solid fa-bars';
+}
+</script>
+</body>
+</html>
